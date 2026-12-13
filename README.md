@@ -44,7 +44,10 @@ terraform-adv-practice/
 ├── 06-hcp-terraform/           # 목표 6  객관식 전용 → 문항 22개
 └── scripts/leftovers.sh        # 실습 후 남은 리소스 점검
 ```
-시나리오 디렉터리에는 `README.md`(문제), 시작 코드, `SOLUTION.md`(해설)가 있고, 필요하면 `solution/`(정답 코드)과 `setup.sh`가 함께 있습니다.
+
+각 영역의 현재 구현과 디렉터리별 역할은 영역 요약에서 확인할 수 있습니다: [01-lifecycle](01-lifecycle/SUMMARY.md), [02-dynamic-config](02-dynamic-config/SUMMARY.md), [03-collaboration](03-collaboration/SUMMARY.md), [04-modules](04-modules/SUMMARY.md), [05-providers](05-providers/SUMMARY.md), [06-hcp-terraform](06-hcp-terraform/SUMMARY.md).
+
+각 시나리오 디렉터리의 `README.md`는 과제와 채점 기준을 안내합니다. Terraform 구성은 각 실습의 root 디렉터리(`main.tf` 등)에 있고, `SOLUTION.md`는 풀이 해설이며 존재하는 `solution/` 디렉터리는 완성 Terraform 구성을 담습니다. `setup.sh` 등 준비 스크립트는 해당 실습에만 포함됩니다. `03-collaboration/s2-remote-state`와 `s3-share-data`는 독립 실행 가능한 하위 root(`bootstrap/`, `app/`, `network/`)를 포함하고, `04-modules/s1-refactor-into-module/solution/modules/` 및 `05-providers/s1-multi-region/solution/modules/`는 재사용 모듈입니다.
 
 ## 4. 목표 ↔ 시나리오 매핑 (27/27)
 
