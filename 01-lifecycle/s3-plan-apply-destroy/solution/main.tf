@@ -14,6 +14,7 @@ variable "reports" {
 }
 
 resource "aws_s3_object" "report" {
+  # count 인덱스가 보고서 목록의 각 항목을 버킷 객체 하나로 만든다.
   count   = length(var.reports)
   bucket  = aws_s3_bucket.logs.id
   key     = "reports/${var.reports[count.index]}.txt"
