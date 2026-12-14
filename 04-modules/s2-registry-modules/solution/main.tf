@@ -5,6 +5,7 @@ variable "envs" {
 
 module "artifacts" {
   source   = "terraform-aws-modules/s3-bucket/aws"
+  # Registry 모듈은 provider lock 파일에 기록되지 않아 version 제약으로 관리한다.
   version  = "~> 4.1"
   for_each = var.envs
 
