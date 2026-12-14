@@ -9,6 +9,7 @@ variable "state_bucket" {
 }
 
 data "aws_ami" "al2023" {
+  # 최신 버전을 선택하되, 이름과 아키텍처 필터로 인스턴스 호환성을 맞춘다.
   most_recent = true
   owners      = ["amazon"]
 
