@@ -31,6 +31,7 @@ variable "egress" {
 }
 
 locals {
+  # name을 키로 삼아 for_each에서 규칙을 안정적으로 식별한다.
   rules         = { for r in csvdecode(file("${path.module}/rules.csv")) : r.name => r }
   tags          = merge(var.default_tags, { Env = var.env })
   instance_type = lookup(var.instance_type_by_env, var.env, "t3.micro")
