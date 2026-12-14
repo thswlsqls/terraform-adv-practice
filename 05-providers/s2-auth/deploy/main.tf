@@ -4,6 +4,7 @@ resource "aws_s3_bucket" "deploy" {
 }
 
 resource "aws_s3_bucket" "forbidden" {
+  # 권한 실습에서만 켜서 허용된 버킷 이름 범위 밖의 생성 오류를 확인한다.
   count         = var.try_forbidden ? 1 : 0
   bucket_prefix = "tfadv-other-"
 }
